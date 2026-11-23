@@ -2,8 +2,8 @@ package Maxbr221.github.icompas.leet54;
 
 public class HouseRobber {
     //Entrada: nums = [1,2,3,1]
-    // Saída: 4
-    // Explicação: Roube a casa 1 (dinheiro = 1) e depois roube a casa 3 (dinheiro = 3).
+    //Saída: 4
+    //Explicação: Roube a casa 1 (dinheiro = 1) e depois roube a casa 3 (dinheiro = 3).
     //Valor total que você pode roubar = 1 + 3 = 4.
     public int rob(int[] nums) {
         if(nums.length == 1){
