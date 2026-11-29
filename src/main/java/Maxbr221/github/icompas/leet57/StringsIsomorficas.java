@@ -2,7 +2,7 @@ package Maxbr221.github.icompas.leet57;
 
 import java.util.HashMap;
 
-public class StringsIsomórficas {
+public class StringsIsomorficas {
 
     public boolean isIsomorphic(String s, String t) {
         HashMap<Character, Character> string1 = new HashMap<>();
